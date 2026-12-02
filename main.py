@@ -67,7 +67,7 @@ def get_inputs(need_direction=False):
                 .strip()
                 .lower()
             )
-            if direction in ["up", "down"]:
+            if direction in ["up", "down"]: #only accept "up" or "down" as valid input
                 break
             print("Error: Please type 'up' or 'down'.")
 
